@@ -17,7 +17,9 @@
     "wave",
     "buttons"
   ],
-  "hidden": [],
+  "hidden": [
+    "socials"
+  ],
   "hero": {
     "greeting": "Hi, I'm",
     "name": "Al Hassan",
@@ -31,7 +33,7 @@
       },
       {
         "icon": "code",
-        "label": "TypeScript · Python"
+        "label": "C++ · Python"
       }
     ]
   },
@@ -73,6 +75,10 @@
           {
             "icon": "brand:neovim",
             "label": "Neovim"
+          },
+          {
+            "icon": "brand:html5",
+            "label": "HTML/CSS"
           }
         ]
       },
@@ -90,6 +96,14 @@
           {
             "icon": "brand:archlinux",
             "label": "Arch Btw"
+          },
+          {
+            "icon": "brand:ollama",
+            "label": "Ollama"
+          },
+          {
+            "icon": "brand:cloudflare",
+            "label": "Cloudflare"
           }
         ]
       }
@@ -98,7 +112,14 @@
   "projects": {
     "source": "pinned",
     "repos": [],
-    "overrides": {},
+    "overrides": {
+      "portfolio-website": {
+        "text": "Personal Website on Cloudflare workers made with hugo framework"
+      },
+      "learncpp": {
+        "text": "learncpp.com practice problems"
+      }
+    },
     "empty": "No description yet.",
     "fork": "Fork"
   },

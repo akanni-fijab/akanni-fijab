@@ -6,10 +6,6 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" width="100%" alt="Tech stack"></picture>
 
-<a href="https://github.com/akanni-fijab/learncpp"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-learncpp-dark.svg"><img src="assets/project-learncpp-light.svg" width="49%" alt="learncpp"></picture></a>&nbsp;<a href="https://github.com/akanni-fijab/projects"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-projects-dark.svg"><img src="assets/project-projects-light.svg" width="49%" alt="projects"></picture></a>
-
-<a href="https://github.com/akanni-fijab/portfolio-website"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-portfolio-website-dark.svg"><img src="assets/project-portfolio-website-light.svg" width="49%" alt="portfolio-website"></picture></a>&nbsp;<a href="https://github.com/akanni-fijab/lazy.nvim-dots"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-lazy-nvim-dots-dark.svg"><img src="assets/project-lazy-nvim-dots-light.svg" width="49%" alt="lazy.nvim-dots"></picture></a>
-
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" width="100%" alt="GitHub activity"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/streak-dark.svg"><img src="assets/streak-light.svg" width="100%" alt="Streak"></picture>

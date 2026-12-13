@@ -1,0 +1,295 @@
+{
+ "key": "5176f94",
+ "stars": 5,
+ "contributions": 140,
+ "repos": 18,
+ "followers": 3,
+ "languages": [
+  [
+   "HTML",
+   114378
+  ],
+  [
+   "Lua",
+   61549
+  ],
+  [
+   "CSS",
+   59151
+  ],
+  [
+   "Python",
+   18960
+  ],
+  [
+   "C",
+   12169
+  ],
+  [
+   "JavaScript",
+   10069
+  ],
+  [
+   "Go",
+   6931
+  ]
+ ],
+ "days": [
+  [
+   {
+    "c": 0,
+    "day": 29,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 30,
+    "today": false
+   },
+   {
+    "c": 2,
+    "day": 1,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 2,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 3,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 4,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 5,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 6,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 7,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 8,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 9,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 10,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 11,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 12,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 13,
+    "today": true
+   },
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ]
+ ],
+ "streak": {
+  "current": 0,
+  "longest": 4
+ },
+ "pins": [],
+ "all": [
+  {
+   "name": "learncpp",
+   "url": "https://github.com/akanni-fijab/learncpp",
+   "text": "",
+   "fork": false,
+   "stars": 1,
+   "language": "C++",
+   "topics": []
+  },
+  {
+   "name": "lazy.nvim-dots",
+   "url": "https://github.com/akanni-fijab/lazy.nvim-dots",
+   "text": "My lazy.nvim dotfile backup",
+   "fork": false,
+   "stars": 1,
+   "language": "Lua",
+   "topics": []
+  },
+  {
+   "name": "portfolio-website",
+   "url": "https://github.com/akanni-fijab/portfolio-website",
+   "text": "",
+   "fork": false,
+   "stars": 1,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "C-stuff",
+   "url": "https://github.com/akanni-fijab/C-stuff",
+   "text": "",
+   "fork": false,
+   "stars": 1,
+   "language": "C",
+   "topics": []
+  },
+  {
+   "name": "projects",
+   "url": "https://github.com/akanni-fijab/projects",
+   "text": "Side projects over the years",
+   "fork": false,
+   "stars": 1,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "nvim-dots",
+   "url": "https://github.com/akanni-fijab/nvim-dots",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Lua",
+   "topics": []
+  },
+  {
+   "name": "CS-50-project",
+   "url": "https://github.com/akanni-fijab/CS-50-project",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "skills-introduction-to-git",
+   "url": "https://github.com/akanni-fijab/skills-introduction-to-git",
+   "text": "Exercise: Introduction to Git",
+   "fork": false,
+   "stars": 0,
+   "language": "Shell",
+   "topics": []
+  },
+  {
+   "name": "crypto_gui",
+   "url": "https://github.com/akanni-fijab/crypto_gui",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "OOP-PythonAssignment-200L-NUN-2026",
+   "url": "https://github.com/akanni-fijab/OOP-PythonAssignment-200L-NUN-2026",
+   "text": "This is the repository to submit your python project.",
+   "fork": true,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "akanni-fijab",
+   "url": "https://github.com/akanni-fijab/akanni-fijab",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "fapex",
+   "url": "https://github.com/akanni-fijab/fapex",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "sgai",
+   "url": "https://github.com/akanni-fijab/sgai",
+   "text": "sgai test website",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "go_go-power-rangers",
+   "url": "https://github.com/akanni-fijab/go_go-power-rangers",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Go",
+   "topics": []
+  },
+  {
+   "name": "ptrtut13",
+   "url": "https://github.com/akanni-fijab/ptrtut13",
+   "text": "A TUTORIAL ON POINTERS AND ARRAYS IN C",
+   "fork": true,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "pyhOn",
+   "url": "https://github.com/akanni-fijab/pyhOn",
+   "text": "Control hOn devices with python",
+   "fork": true,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "hon",
+   "url": "https://github.com/akanni-fijab/hon",
+   "text": "Home Assistant integration for Haier hOn: support for Haier/Candy/Hoover home appliances like washing machines and air conditioners in 19 languages.",
+   "fork": true,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "tachiyomi",
+   "url": "https://github.com/akanni-fijab/tachiyomi",
+   "text": "Free and open source manga reader for Android.",
+   "fork": true,
+   "stars": 0,
+   "language": "Kotlin",
+   "topics": []
+  }
+ ]
+}

@@ -17,9 +17,7 @@
     "wave",
     "buttons"
   ],
-  "hidden": [
-    "socials"
-  ],
+  "hidden": [],
   "hero": {
     "greeting": "Hi, I'm",
     "name": "Al Hassan",
@@ -143,19 +141,15 @@
   "socials": {
     "items": [
       {
-        "icon": "brand:telegram",
-        "url": "https://t.me/"
+        "icon": "brand:linksys",
+        "url": "https://ng.linkedin.com/in/al-hassan-fijabi-731a93296"
       },
       {
-        "icon": "brand:discord",
-        "url": "https://discord.com/"
-      },
-      {
-        "icon": "brand:x",
-        "url": "https://x.com/"
+        "icon": "brand:instagram",
+        "url": "https://www.instagram.com/fijab234/"
       }
     ],
-    "variant": "chip",
+    "variant": "icon",
     "fill": "tonal",
     "card": true
   },

@@ -2,9 +2,15 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="100%" alt="Hi, I&#x27;m Al Hassan"></picture>
 
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-l-dark.svg"><img src="assets/social-l-light.svg" width="42.380%" alt=""></picture><a href="https://ng.linkedin.com/in/al-hassan-fijabi-731a93296"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-1-dark.svg"><img src="assets/social-1-light.svg" width="7.619%" alt="linksys"></picture></a><a href="https://www.instagram.com/fijab234/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-2-dark.svg"><img src="assets/social-2-light.svg" width="7.619%" alt="instagram"></picture></a><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-r-dark.svg"><img src="assets/social-r-light.svg" width="42.380%" alt=""></picture>
+
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/about-dark.svg"><img src="assets/about-light.svg" width="100%" alt="About me"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" width="100%" alt="Tech stack"></picture>
+
+<a href="https://github.com/akanni-fijab/learncpp"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-learncpp-dark.svg"><img src="assets/project-learncpp-light.svg" width="49%" alt="learncpp"></picture></a>&nbsp;<a href="https://github.com/akanni-fijab/projects"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-projects-dark.svg"><img src="assets/project-projects-light.svg" width="49%" alt="projects"></picture></a>
+
+<a href="https://github.com/akanni-fijab/portfolio-website"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-portfolio-website-dark.svg"><img src="assets/project-portfolio-website-light.svg" width="49%" alt="portfolio-website"></picture></a>&nbsp;<a href="https://github.com/akanni-fijab/lazy.nvim-dots"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-lazy-nvim-dots-dark.svg"><img src="assets/project-lazy-nvim-dots-light.svg" width="49%" alt="lazy.nvim-dots"></picture></a>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" width="100%" alt="GitHub activity"></picture>
 

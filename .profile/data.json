@@ -1,8 +1,8 @@
 {
- "key": "46e1a00",
- "stars": 5,
- "contributions": 140,
- "repos": 18,
+ "key": "c800a1c5",
+ "stars": 6,
+ "contributions": 141,
+ "repos": 19,
  "followers": 3,
  "languages": [
   [
@@ -19,7 +19,7 @@
   ],
   [
    "Python",
-   18960
+   22102
   ],
   [
    "C",
@@ -113,9 +113,13 @@
    {
     "c": 0,
     "day": 13,
+    "today": false
+   },
+   {
+    "c": 6,
+    "day": 14,
     "today": true
    },
-   null,
    null,
    null,
    null,
@@ -124,11 +128,66 @@
   ]
  ],
  "streak": {
-  "current": 0,
+  "current": 1,
   "longest": 4
  },
- "pins": [],
+ "pins": [
+  {
+   "name": "C-stuff",
+   "url": "https://github.com/akanni-fijab/C-stuff",
+   "text": "",
+   "fork": false,
+   "stars": 1,
+   "language": "C",
+   "topics": []
+  },
+  {
+   "name": "lazy.nvim-dots",
+   "url": "https://github.com/akanni-fijab/lazy.nvim-dots",
+   "text": "My lazy.nvim dotfile backup",
+   "fork": false,
+   "stars": 1,
+   "language": "Lua",
+   "topics": []
+  },
+  {
+   "name": "learncpp",
+   "url": "https://github.com/akanni-fijab/learncpp",
+   "text": "",
+   "fork": false,
+   "stars": 1,
+   "language": "C++",
+   "topics": []
+  },
+  {
+   "name": "morning-breif",
+   "url": "https://github.com/akanni-fijab/morning-breif",
+   "text": "Morning Breif Program written in python with Async",
+   "fork": false,
+   "stars": 1,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "portfolio-website",
+   "url": "https://github.com/akanni-fijab/portfolio-website",
+   "text": "",
+   "fork": false,
+   "stars": 1,
+   "language": "HTML",
+   "topics": []
+  }
+ ],
  "all": [
+  {
+   "name": "morning-breif",
+   "url": "https://github.com/akanni-fijab/morning-breif",
+   "text": "Morning Breif Program written in python with Async",
+   "fork": false,
+   "stars": 1,
+   "language": "Python",
+   "topics": []
+  },
   {
    "name": "learncpp",
    "url": "https://github.com/akanni-fijab/learncpp",

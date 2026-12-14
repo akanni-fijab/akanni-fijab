@@ -1,7 +1,7 @@
 {
   "version": 1,
   "login": "akanni-fijab",
-  "seed": "#632673",
+  "seed": "#813681",
   "seedFromAvatar": true,
   "scheme": "tonalSpot",
   "motion": true,
@@ -21,9 +21,9 @@
   "hero": {
     "greeting": "Hi, I'm",
     "name": "Al Hassan",
-    "subtitle": "I build interfaces and small useful tools and open source software.",
+    "subtitle": "I build interfaces and small useful tools and open source software",
     "typing": true,
-    "avatarShape": "cookie12",
+    "avatarShape": "cookie",
     "chips": [
       {
         "icon": "location_on",
@@ -31,7 +31,7 @@
       },
       {
         "icon": "code",
-        "label": "C++ · Python"
+        "label": "Linux · Python  · Git "
       }
     ]
   },
@@ -40,15 +40,15 @@
     "items": [
       {
         "icon": "person",
-        "label": "Developer and designer"
+        "label": "Software Developer and Compturer  Engineer"
       },
       {
         "icon": "code",
-        "label": "Software Development"
+        "label": "Mostly Python and Linux"
       },
       {
         "icon": "palette",
-        "label": "Scripting, automation and AI"
+        "label": "Into Open Source development,automation and AI"
       }
     ]
   },
@@ -77,6 +77,10 @@
           {
             "icon": "brand:html5",
             "label": "HTML/CSS"
+          },
+          {
+            "icon": "brand:cloudflare",
+            "label": "Cloudflare"
           }
         ]
       },
@@ -92,16 +96,24 @@
             "label": "Linux"
           },
           {
+            "icon": "brand:githubactions",
+            "label": "GitHub Actions"
+          },
+          {
             "icon": "brand:archlinux",
             "label": "Arch Btw"
+          },
+          {
+            "icon": "brand:uv",
+            "label": "uv"
           },
           {
             "icon": "brand:ollama",
             "label": "Ollama"
           },
           {
-            "icon": "brand:cloudflare",
-            "label": "Cloudflare"
+            "icon": "brand:vmware",
+            "label": "Vmware"
           }
         ]
       }
@@ -110,14 +122,7 @@
   "projects": {
     "source": "pinned",
     "repos": [],
-    "overrides": {
-      "portfolio-website": {
-        "text": "Personal Website on Cloudflare workers made with hugo framework"
-      },
-      "learncpp": {
-        "text": "learncpp.com practice problems"
-      }
-    },
+    "overrides": {},
     "empty": "No description yet.",
     "fork": "Fork"
   },
@@ -141,23 +146,23 @@
   "socials": {
     "items": [
       {
-        "icon": "brand:linksys",
-        "url": "https://ng.linkedin.com/in/al-hassan-fijabi-731a93296"
-      },
-      {
         "icon": "brand:instagram",
         "url": "https://www.instagram.com/fijab234/"
+      },
+      {
+        "icon": "brand:protonmail",
+        "url": "mailto:alhassanfijabi@proton.me"
       }
     ],
-    "variant": "icon",
-    "fill": "tonal",
+    "variant": "chip",
+    "fill": "filled",
     "card": true
   },
   "buttons": {
     "items": [
       {
         "icon": "language",
-        "label": "Personal website",
+        "label": "My website",
         "url": "https://portfolio.akanni.dev/",
         "style": "filled"
       },
@@ -168,6 +173,6 @@
         "style": "tonal"
       }
     ],
-    "card": false
+    "card": true
   }
 }

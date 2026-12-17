@@ -1,6 +1,6 @@
 {
- "key": "47750a93",
- "stars": 6,
+ "key": "5eef8aa5",
+ "stars": 7,
  "contributions": 143,
  "repos": 20,
  "followers": 3,
@@ -192,6 +192,15 @@
  ],
  "all": [
   {
+   "name": "context-memory",
+   "url": "https://github.com/akanni-fijab/context-memory",
+   "text": "Offline-first MCP server for persistent cross-session memory (SQLite+FTS5, stdio, uv)",
+   "fork": false,
+   "stars": 1,
+   "language": "Python",
+   "topics": []
+  },
+  {
    "name": "morning-breif",
    "url": "https://github.com/akanni-fijab/morning-breif",
    "text": "Morning Breif Program written in python with Async",
@@ -242,15 +251,6 @@
    "text": "Side projects over the years",
    "fork": false,
    "stars": 1,
-   "language": "Python",
-   "topics": []
-  },
-  {
-   "name": "context-memory",
-   "url": "https://github.com/akanni-fijab/context-memory",
-   "text": "Offline-first MCP server for persistent cross-session memory (SQLite+FTS5, stdio, uv)",
-   "fork": false,
-   "stars": 0,
    "language": "Python",
    "topics": []
   },

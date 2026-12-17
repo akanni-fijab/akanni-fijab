@@ -120,10 +120,25 @@
     ]
   },
   "projects": {
-    "source": "pinned",
-    "repos": [],
-    "overrides": {},
-    "empty": "No description yet.",
+    "source": "manual",
+    "repos": [
+      "context-memory",
+      "morning-breif",
+      "portfolio-website",
+      "learncpp",
+      "lazy.nvim-dots",
+      "CS-50-project"
+    ],
+    "overrides": {
+      "portfolio-website": {
+        "text": "personal website hosted on cloudflare workers",
+        "icon": "public"
+      },
+      "learncpp": {
+        "text": "practice problems from learncpp.com"
+      }
+    },
+    "empty": "CS50 final project",
     "fork": "Fork"
   },
   "stats": {

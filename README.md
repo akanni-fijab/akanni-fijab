@@ -12,7 +12,7 @@
 
 <a href="https://github.com/akanni-fijab/portfolio-website"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-portfolio-website-dark.svg"><img src="assets/project-portfolio-website-light.svg" width="49%" alt="portfolio-website"></picture></a>&nbsp;<a href="https://github.com/akanni-fijab/learncpp"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-learncpp-dark.svg"><img src="assets/project-learncpp-light.svg" width="49%" alt="learncpp"></picture></a>
 
-<a href="https://github.com/akanni-fijab/lazy.nvim-dots"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-lazy-nvim-dots-dark.svg"><img src="assets/project-lazy-nvim-dots-light.svg" width="49%" alt="lazy.nvim-dots"></picture></a>&nbsp;<a href="https://github.com/akanni-fijab/CS-50-project"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-cs-50-project-dark.svg"><img src="assets/project-cs-50-project-light.svg" width="49%" alt="CS-50-project"></picture></a>
+<a href="https://github.com/akanni-fijab/CS-50-project"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-cs-50-project-dark.svg"><img src="assets/project-cs-50-project-light.svg" width="49%" alt="CS-50-project"></picture></a>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" width="100%" alt="GitHub activity"></picture>
 

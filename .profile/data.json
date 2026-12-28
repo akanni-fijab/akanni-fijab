@@ -1,8 +1,8 @@
 {
- "key": "dd6258cf",
- "stars": 7,
- "contributions": 136,
- "repos": 23,
+ "key": "e989a6ea",
+ "stars": 6,
+ "contributions": 130,
+ "repos": 22,
  "followers": 3,
  "languages": [
   [
@@ -18,12 +18,12 @@
    114378
   ],
   [
-   "Lua",
-   61549
-  ],
-  [
    "CSS",
    59151
+  ],
+  [
+   "Lua",
+   53277
   ],
   [
    "Python",
@@ -142,15 +142,6 @@
    "topics": []
   },
   {
-   "name": "lazy.nvim-dots",
-   "url": "https://github.com/akanni-fijab/lazy.nvim-dots",
-   "text": "My lazy.nvim dotfile backup",
-   "fork": false,
-   "stars": 1,
-   "language": "Lua",
-   "topics": []
-  },
-  {
    "name": "learncpp",
    "url": "https://github.com/akanni-fijab/learncpp",
    "text": "",
@@ -204,15 +195,6 @@
    "fork": false,
    "stars": 1,
    "language": "C++",
-   "topics": []
-  },
-  {
-   "name": "lazy.nvim-dots",
-   "url": "https://github.com/akanni-fijab/lazy.nvim-dots",
-   "text": "My lazy.nvim dotfile backup",
-   "fork": false,
-   "stars": 1,
-   "language": "Lua",
    "topics": []
   },
   {

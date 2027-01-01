@@ -1,37 +1,37 @@
 {
- "key": "457de14e",
+ "key": "30b854b0",
  "stars": 6,
- "contributions": 130,
- "repos": 22,
+ "contributions": 131,
+ "repos": 23,
  "followers": 3,
  "languages": [
   [
    "Kotlin",
-   345879
+   495452
+  ],
+  [
+   "AIDL",
+   471747
+  ],
+  [
+   "C",
+   389353
+  ],
+  [
+   "C++",
+   330932
   ],
   [
    "Rust",
-   265739
+   308603
   ],
   [
    "HTML",
    114378
   ],
   [
-   "CSS",
-   59151
-  ],
-  [
-   "Lua",
-   53277
-  ],
-  [
-   "Python",
-   50759
-  ],
-  [
-   "C",
-   12169
+   "Java",
+   71798
   ]
  ],
  "days": [
@@ -136,7 +136,7 @@
     "today": false
    },
    {
-    "c": 0,
+    "c": 1,
     "day": 1,
     "today": true
    },
@@ -144,7 +144,7 @@
   ]
  ],
  "streak": {
-  "current": 0,
+  "current": 1,
   "longest": 4
  },
  "pins": [
@@ -239,6 +239,24 @@
    "stars": 1,
    "language": "Python",
    "topics": []
+  },
+  {
+   "name": "oneos-xiaomi-17t",
+   "url": "https://github.com/akanni-fijab/oneos-xiaomi-17t",
+   "text": "Zero-brick, zero-reboot containerized multi-OS engine (Guest Mode & Native Direct-HW Mode) for Xiaomi 17T (chagall / HyperOS 4 / Android 17 / KernelSU temproot)",
+   "fork": false,
+   "stars": 0,
+   "language": "AIDL",
+   "topics": [
+    "android",
+    "container",
+    "hyperos",
+    "jetpack-compose",
+    "kernelsu",
+    "lineageos",
+    "rust",
+    "xiaomi"
+   ]
   },
   {
    "name": "thumbpad",
